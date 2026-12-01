@@ -58,3 +58,4 @@ public class Quad {
         return false;
     }
 }
+// add insert method and then build a tree to test the methods
