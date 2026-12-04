@@ -1,15 +1,3 @@
-class Point {
-    int x, y;
-    Point(int _x, int _y){
-        x = _x;
-        y = _y;
-    }
-    Point (){
-        x = 0;
-        y = 0;
-    }
-}
-
 class Node {
     Point pos;
     String target;
